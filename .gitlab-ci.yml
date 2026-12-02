@@ -4,7 +4,7 @@
 # Detected: node(.)
 include:
   - project: qux-corp/qux-ci-templates
-    ref: v1.0.3
+    ref: v1.0.4
     file:
       - common.yml
       - security.yml
